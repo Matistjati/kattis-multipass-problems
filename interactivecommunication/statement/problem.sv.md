@@ -1,4 +1,4 @@
-# Interactive Communication
+# (Markdown)
 
 Your solution will be run in two stages. The stages are independent and you cannot pass information between them.
 

@@ -1,3 +1,4 @@
+# Markdown
 ![The enigma, an encryption machine that solves this problem.  
 CC BY 2.0 by William Warby on Wikimedia Commons](Enigma.jpg)
 
